@@ -2,6 +2,11 @@ Welcome to the feedly wiki!
 
 # Feedly proposal
 
-[Feedly Heroku]() (this link doesn't work yet)
-[Github](https://github.com/) 
+[Feedly Heroku]() (this link doesn't work yet)  
+[MVP List](mvp-list)  
+[Routes](routes)  
+[Sample State](sample-state)  
+[Component Hierarchy](component-hierarchy)  
+[Wireframes](wireframes)  
+
 
