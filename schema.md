@@ -25,7 +25,7 @@ subscriptions:
 -collection_id  
 -timestamps 
 
-*note: The subscriptions join table has foreign keys for an rss feed and the collection it belongs to. Since each collection belongs to one user (see collections table), we have the following has-many-through association between users and rss feeds: users => collections => subscriptions => rss_feeds.
+*note: The subscriptions join table has foreign keys for the rss feed and the collection it belongs to. Since each collection belongs to one user (see collections table), we have the following has-many-through association between users and rss feeds: users => collections => subscriptions => rss_feeds.
 
 articles:  
 -id  
