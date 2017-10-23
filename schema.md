@@ -31,6 +31,7 @@ subscriptions:
 articles:  
 -id  
 -rss_xml_data (?)  
+-rss_feed_id  
 -timestamps  
 
 *note: I can think of two plausible ways of storing articles on the backend:  
