@@ -16,6 +16,8 @@ Frontend Routes:
 
 Backend Routes (API Endpoints): 
 
+(note: These are very rough...my general approach may need to be overhauled.)
+
 session:  
 - POST /session (note: login)  
 - DELETE /session (note: logout)
@@ -26,9 +28,3 @@ users:
 --PATCH /api/users/:user_id --- (note: This could be used to update instances of a user's saved articles or followed publications, a la the way Ali used PATCH in lecture. 
 
 
-publications: 
--GET /api/index -- maybe useful for searching?
-
-collections_publication_join_table: (this is also a big question mark)
--POST /api/subscription -- for adding a publication to a category (?)
--DELETE /api/subscription/:sub_id ---for removing a publication from a category (?)
