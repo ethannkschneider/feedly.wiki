@@ -11,6 +11,7 @@ users:
 rss_feeds:   
 -id  
 -name  
+-url  
 -timestamps
 
 collections:  
@@ -48,3 +49,16 @@ article_reads:
 -article_id  
 -user_id  
 -timestamps  
+
+(bonus)
+*Search: One way to implement a search would be to manually look for rss feeds for popular content-generating sites, store their information in the rss_feeds table, and then have the frontend search feature simply look through all rss feeds matching either a name or a tagging (hence the tags and taggings tables below). These seems doable, but having to manually add rss feeds to the database seems inefficient. Is there a better way? 
+
+tags:  
+-id  
+-tag_name  
+-timestamps  
+
+taggings:  
+-id  
+-tag_id  
+-rss_feed_id
