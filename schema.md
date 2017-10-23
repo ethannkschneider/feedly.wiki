@@ -34,7 +34,7 @@ articles:
 
 *note: I can think of two plausible ways of storing articles on the backend:  
 (1) By first parsing the rss feed they came from on the front end, and then storing all appropriate content and metadata on the backend in specific columns in the articles table (e.g. 'headline', 'author', 'date published', etc.).  
-(2) By simply extracting the raw xml data from the rss feed pertaining to the article, and storing the raw xml data on the backend. The data could then be parsed (using jbuilder?) before being sent back to the front end when needed. 
+(2) By simply extracting the raw xml data from the rss feed pertaining to the article, and storing the raw xml data on the backend. The data could then be parsed (using jbuilder?) before being sent back to the front end when needed.   
 **note: Articles are saved to the database only when they are marked "read" or "saved" by a user. The following two join tables connect users to relevant sets of articles.  
 
 
