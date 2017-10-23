@@ -16,7 +16,7 @@ rss_feeds:
 collections:  
 -id  
 -name  
--user_id
+-user_id  
 -timestamps 
 
 subscriptions:  
