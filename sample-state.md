@@ -28,7 +28,8 @@ State Shape:
             image_url: #,  
             date_published: #,  
             favorited: false,    
-            read: false,      
+            read: false,  
+            saved: true,        
             content: #    (note: some rss feeds are 'truncated' (only a blurb) -- why?)    
            }  
         ...  
