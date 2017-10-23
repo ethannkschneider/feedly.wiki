@@ -3,8 +3,8 @@ Frontend Routes:
 /login  
 /signup  (note: on real site, there is a '/welcome' route with a modal displaying either sign up or login form)  
 /my       (note: basically a category index view page)  
-/category/:category_id  (note: category show page, containing article index)
-/latest     (note: basically an article index page)
+/category/:category_id  (note: category show page, containing article index)  
+/latest     (note: basically an article index page)  
 /entry/:article_id    (note: basically an article show page)  
 /saved  
 /subscription/:feed_id  (note: basically an rss_feed show page)  
