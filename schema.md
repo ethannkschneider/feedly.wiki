@@ -61,4 +61,5 @@ tags:
 taggings:  
 -id  
 -tag_id  
--rss_feed_id
+-rss_feed_id  
+-timestamps
